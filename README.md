@@ -37,3 +37,7 @@ Tests run in a simulated shop and send no input: `"Seed Sniper.exe" --test buy-1
 ## Status
 
 Layout and colors come from two screenshots of the real shop. Buying has been tested only in the simulated shop. How a sold-out seed looks in the real game has not been checked.
+
+## License
+
+[MIT](LICENSE)
